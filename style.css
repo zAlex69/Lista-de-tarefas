@@ -2,6 +2,7 @@ body {
     background-color: rgba(0, 14, 1, 0.842);
     max-width: 400px;
     margin: 100px auto;
+    font-family: "Comic Sans MS", sans-serif;
 }
 
 
@@ -9,23 +10,38 @@ h1 {
     color: rgba(0, 255, 0, 0.726);
     font-size: 44px;
     text-align: center;
+    font-family: "Comic Sans MS", sans-serif;
+}
+
+.form-row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 20px;
 }
 
 input {
     height: 40px;
     border: 1px solid rgba(0, 255, 0, 0.726);
+    font-family: "Comic Sans MS", sans-serif;
     background-color: rgb(3, 19, 4);
     color: #eee;
     outline: none;
-    width: 80%;
+    flex: 1;
+    min-width: 0;
+    border-radius: 5px;
 }
 
 button {
     height: 44px;
-    border: none;
+    border: 1px solid rgb(13, 100, 13);
     background-color: rgba(0, 255, 0, 0.404);
     color: #fff;
     cursor: pointer;
+    font-family: "Comic Sans MS", sans-serif;
+    width: 80px;
+    transition: background-color 0.3s;
+    border-radius: 5px;
 }
 
 button:hover {
@@ -34,4 +50,27 @@ button:hover {
 
 button:active {
     background-color: rgb(22, 241, 22);
+}
+
+li {
+    background-color: rgba(15, 82, 19, 0.493);
+    color: #eee;
+    padding: 10px;
+    margin-bottom: 5px;
+    border: 1px solid rgba(0, 255, 0, 0.336);
+    border-radius: 7px;
+    font-family: "Comic Sans MS", sans-serif;
+    display: flex;
+    justify-content: space-between;
+    font-weight: bold;
+}
+
+ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+span.delete {
+    cursor: pointer;
+
 }
