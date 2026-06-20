@@ -1,11 +1,14 @@
 function adicionarTarefa() {
-    let input = document.querySelector("input").value;
+    let input = document.querySelector("input").value
     
-    let li = document.createElement("li");
-    li.textContent = input;
-    li.innerHTML = input + "<span>❌</span>";
-    document.querySelector("ul").appendChild(li);
+    let li = document.createElement("li")
+    li.innerHTML = input + '<span onclick="deletarTarefa(this)">❌</span>'
+    document.querySelector("ul").appendChild(li)
 
-    input.value = "";
+    document.querySelector("input").value = ""
 }
 
+function deletarTarefa(li) {
+    li.parentElement.remove()
+    
+}
