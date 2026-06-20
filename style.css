@@ -70,7 +70,6 @@ ul {
     padding: 0;
 }
 
-span.delete {
+span {
     cursor: pointer;
-
 }
